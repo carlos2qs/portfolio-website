@@ -38,9 +38,9 @@ body {
    ========================= */
 
 .home {
-    background-image: url("images/background.jpg");
+    background-image: url("images/pokewall.jpg");
     background-size: cover;
-    background-position: center;
+    background-position: center;    
     background-repeat: no-repeat;
 }
 
@@ -56,11 +56,11 @@ body {
 
     position: absolute;
     top: 100px;
-    left: 50px;
+    right: 50px;
 }
 
 .menu a {
-    color: #f5f5f5;
+    color: #4D9BC9;
     text-decoration: none;
 
     font-size: 18px;
@@ -169,11 +169,19 @@ body {
 .about-section,
 .project-section,
 .contact-section {
-    background-image: url("images/Sasuke.jpg");
+    background-image: url("images/mewaback.jpg");
     background-size: contain;
     background-position: top right;
     background-repeat: no-repeat;
 }
+
+
+.about-section,
+.project-section,
+.contact-section {
+    color: #E99AB8;
+}
+
 
 .contact-content {
     position: absolute;
@@ -188,7 +196,7 @@ body {
 }
 
 .contact-content a {
-    color: #f5f5f5;
+    color: #E99AB8;
     text-decoration: none;
 
     font-weight: bold;
@@ -210,7 +218,7 @@ body {
     border: none;
     padding: 0;
 
-    color: #f5f5f5;
+    color: #E99AB8;
 
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -228,7 +236,7 @@ body {
 }
 
 .copy-message {
-    color: #f5f5f5;
+    color: #E99AB8;
 
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
